@@ -1,0 +1,16 @@
+# Installed dependencies and generated frontend/backend output
+node_modules/
+dist/
+coverage/
+*.log
+
+# Machine-local configuration and secret material
+.env
+.env.*
+!.env.example
+*.local.ps1
+.secrets/
+*.pem
+*.key
+*.pfx
+*.p12
